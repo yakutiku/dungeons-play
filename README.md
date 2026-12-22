@@ -3,5 +3,5 @@
 「ダンジョンズ」の戦闘確認モード(Web 版)。遊ぶ:https://yakutiku.github.io/dungeons-play/
 
 - ここには書き出したファイルだけを置く(コードは非公開のリポジトリ)
-- 今の版:dungeons の `be8d3b1`(C7-1 魔法使いの神秘・イベント・実績と、剣士の瞬足。PR のブランチの版)
+- 今の版:dungeons の `e639b39`(PR130。C7-2 魔法使いの固有スキル4つ。PR のブランチの版)
 - 文字:BIZ UDPゴシック(SIL Open Font License)
